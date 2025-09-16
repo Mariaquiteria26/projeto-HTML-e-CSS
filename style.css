@@ -1,6 +1,28 @@
 ul { 
     list-style-type: none;
     margin: 0;
-    padding: 0;
+    padding: 10px;
+    background-color: hotpink;
+    display: flex;
+    text-align: right;
+    
+    } 
+li, a {
+    color: darkviolet;
+    padding-left: 10px;
+    display:block
+    }
+a {
+  color: rebeccapurple;
+  text-decoration: none;
+  display: block
+}
 
+a:hover {
+  color: rgb(231, 8, 138);
+  text-decoration: underline;
+  display: block;
+}
+body {
+    margin: 0;
 }
