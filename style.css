@@ -1,28 +1,35 @@
+nav {
+    background-color: #00102e;
+}
+
 ul { 
     list-style-type: none;
-    margin: 0;
-    padding: 10px;
-    background-color: hotpink;
+    margin: 0 380px 0 0;
+    padding: 40px;
     display: flex;
-    text-align: right;
-    
-    } 
+    justify-content: flex-end;
+}
+
 li, a {
-    color: darkviolet;
     padding-left: 10px;
-    display:block
+    font-size: 19px;
     }
+
 a {
-  color: rebeccapurple;
+  color: white;
   text-decoration: none;
-  display: block
+  
 }
 
 a:hover {
-  color: rgb(231, 8, 138);
+  color: rgb(163, 159, 162);
   text-decoration: underline;
-  display: block;
 }
+
 body {
     margin: 0;
+}
+
+li {
+  margin: 0 8px;
 }
